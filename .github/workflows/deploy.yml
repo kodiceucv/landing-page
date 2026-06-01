@@ -82,3 +82,9 @@ jobs:
             
             # Limpia imágenes viejas de Docker para que el disco duro no se llene
             docker image prune -f
+            
+            # Ejecuta las migraciones automáticamente
+            docker exec laravel_php php artisan migrate --force
+            
+            # Limpia la caché de Laravel para que tome los nuevos cambios
+            docker exec laravel_php php artisan optimize:clear
