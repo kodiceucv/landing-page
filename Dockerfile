@@ -1,5 +1,5 @@
 # 1. Usa la imagen de PHP optimizada para FPM
-FROM php:8.2-fpm
+FROM php:8.3-fpm
 
 # 2. Se define la carpeta de trabajo dentro del contenedor
 WORKDIR /var/www
@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y \
     libpng-dev \
     libonig-dev \
     libxml2-dev \
+    libzip-dev \
     zip \
     unzip
 
@@ -18,7 +19,7 @@ RUN apt-get update && apt-get install -y \
 RUN apt-get clean && rm -rf /var/lib/apt/lists/*
 
 # 4. Se instala las extensiones de PHP requeridas por Laravel
-RUN docker-php-ext-install pdo_mysql mbstring exif pcntl bcmath gd
+RUN docker-php-ext-install pdo_mysql mbstring exif pcntl bcmath gd zip
 
 # 5. Se copia Composer desde su imagen oficial
 COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
