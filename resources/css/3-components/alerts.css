@@ -1,0 +1,43 @@
+/**
+ * 3-components/alerts.css
+ * Alertas inline
+ */
+
+.alert {
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+    font-size: var(--font-size-sm);
+    display: flex;
+    align-items: flex-start;
+    border: 1px solid transparent;
+    border-left-width: 4px;
+}
+
+.alert-info {
+    background-color: var(--info-bg);
+    color: var(--info-dark);
+    border-color: var(--info-bg);
+    border-left-color: var(--info-color);
+}
+
+.alert-success {
+    background-color: var(--success-bg);
+    color: var(--success-dark);
+    border-color: var(--success-bg);
+    border-left-color: var(--success-color);
+}
+
+.alert-warning {
+    background-color: var(--warning-bg);
+    color: var(--warning-dark);
+    border-color: var(--warning-bg);
+    border-left-color: var(--warning-color);
+}
+
+.alert-danger {
+    background-color: var(--danger-bg);
+    color: var(--danger-dark);
+    border-color: var(--danger-bg);
+    border-left-color: var(--danger-color);
+}

@@ -1,0 +1,118 @@
+/**
+ * 3-components/team-card.css
+ * Profile cards de integrantes del equipo
+ */
+
+.team-grid {
+  /* Depende del .grid-2 del layout, pero aquí aplicamos estilos extra si los hay */
+  display: grid;
+  gap: var(--spacing-xl);
+}
+
+.team-card {
+  display: flex;
+  align-items: center;
+  background-color: var(--surface);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  padding: var(--spacing-md);
+  gap: var(--spacing-lg);
+  transition: box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* Variante Oscura */
+.team-card-dark {
+  background: var(--grad-card);
+  color: var(--text-on-dark);
+  border: 1px solid var(--border-dark);
+}
+
+.team-card-dark .team-card-name {
+  color: var(--text-on-dark);
+}
+
+.team-card-dark .team-card-role {
+  color: var(--violet);
+}
+
+.team-card-dark .team-card-bio {
+  color: var(--border);
+}
+
+/* Foto del integrante */
+.team-card-photo {
+  flex-shrink: 0;
+  width: 140px;
+  height: 140px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--bg-secondary);
+}
+
+.team-card-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Información */
+.team-card-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.team-card-name {
+  font-size: var(--font-size-lg);
+  margin-bottom: 0;
+}
+
+.team-card-role {
+  font-size: var(--font-size-sm);
+  color: var(--violet-dark);
+  font-weight: 600;
+  margin-bottom: var(--spacing-xs);
+}
+
+.team-card-bio {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Redes Sociales */
+.team-card-socials {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.team-card-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-secondary);
+  transition: background-color 0.2s ease;
+}
+
+.team-card-social img {
+  width: 16px;
+  height: 16px;
+}
+
+.team-card-social:hover {
+  background-color: var(--violet-soft);
+}
+
+.team-card-dark .team-card-social {
+  background-color: var(--dark-card);
+}
+
+.team-card-dark .team-card-social:hover {
+  background-color: var(--dark-mid);
+}

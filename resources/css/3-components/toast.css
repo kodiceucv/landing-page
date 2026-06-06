@@ -1,0 +1,46 @@
+/**
+ * 3-components/toast.css
+ * Notificaciones temporales
+ */
+
+.toast {
+    position: fixed;
+    top: calc(var(--navbar-height) + 12px);
+    right: 20px;
+    min-width: 280px;
+    max-width: 400px;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    background-color: var(--surface);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-lg);
+    font-size: var(--font-size-sm);
+    z-index: 10000;
+    cursor: pointer;
+    border-left: 4px solid var(--border);
+    transform: translateX(120%);
+    animation: slide-in-toast 0.3s forwards cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes slide-in-toast {
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Variantes de Toast */
+.toast-success {
+    border-left-color: var(--success-color);
+}
+
+.toast-error {
+    border-left-color: var(--danger-color);
+}
+
+.toast-warning {
+    border-left-color: var(--warning-color);
+}
+
+.toast-info {
+    border-left-color: var(--info-color);
+}

@@ -1,0 +1,94 @@
+/**
+ * 3-components/buttons.css
+ * Botones y sus variantes
+ */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px var(--spacing-lg);
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: var(--font-size-base);
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+/* Variantes de Color con Degradados */
+.btn-primary {
+    background: var(--grad-accent);
+    color: var(--text-on-accent);
+    border: none;
+    box-shadow: var(--shadow-glow);
+}
+
+.btn-primary:hover {
+    background: var(--grad-accent-hover);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-1px);
+    /* Pequeño salto al pasar el mouse */
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--violet);
+    border-color: var(--violet);
+}
+
+.btn-secondary:hover {
+    background-color: var(--violet-soft);
+}
+
+.btn-cyan {
+    background-color: transparent;
+    color: var(--cyan-dark);
+    border-color: var(--cyan);
+}
+
+.btn-cyan:hover {
+    background-color: var(--cyan-soft);
+}
+
+.btn-dark {
+    background-color: var(--dark-card);
+    color: var(--text-on-dark);
+    border-color: var(--dark-card);
+}
+
+.btn-dark:hover {
+    background-color: var(--dark-mid);
+    border-color: var(--dark-mid);
+}
+
+.btn-ghost {
+    background-color: transparent;
+    color: var(--text-secondary);
+}
+
+.btn-ghost:hover {
+    color: var(--violet-light);
+    background-color: var(--bg-secondary);
+}
+
+/* Tamaños */
+.btn-sm {
+    padding: 6px var(--spacing-md);
+    font-size: var(--font-size-sm);
+    border-radius: var(--radius-sm);
+}
+
+.btn-lg {
+    padding: 14px var(--spacing-xl);
+    font-size: var(--font-size-md);
+}
+
+/* Estados */
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}

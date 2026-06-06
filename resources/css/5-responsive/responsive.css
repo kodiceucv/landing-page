@@ -1,0 +1,102 @@
+/* 5-responsive/responsive.css
+ * Media queries y comportamientos responsive según CSS-REFERENCE.md
+ */
+
+/* Breakpoints */
+@media (max-width: 1024px) {
+  /* Tablet / small laptops */
+  .grid-2, .grid-3,
+  .hero .container {
+    grid-template-columns: repeat(1, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  .navbar .navbar-nav {
+    display: none;
+  }
+
+  .navbar .navbar-toggle {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile */
+  .hero {
+    min-height: 60vh;
+  }
+
+  .hero .container {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .hero-image {
+    display: none !important;
+  }
+
+  .hero .hero-title {
+    font-size: var(--font-size-xl);
+  }
+
+  .hero .hero-subtitle {
+    font-size: var(--font-size-base);
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+  }
+
+  .btn-lg {
+    display: block;
+    width: 100%;
+  }
+
+  .section,
+  .section-alt,
+  .section-dark {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .modal {
+    width: calc(100% - 32px);
+    max-width: none;
+  }
+
+  .toast {
+    right: 12px;
+    left: 12px;
+    width: auto;
+  }
+
+  /* Team cards: vertical layout */
+  .team-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .team-card-photo {
+    margin: 0 auto 12px auto;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Mobile S - ajustes menores */
+  .hero .hero-title {
+    font-size: var(--font-size-lg);
+  }
+
+  .hero .hero-subtitle {
+    font-size: var(--font-size-sm);
+  }
+
+  .container, .container-md {
+    padding-left: var(--spacing-sm);
+    padding-right: var(--spacing-sm);
+  }
+}

@@ -1,0 +1,104 @@
+/*
+ * 1-base/variables.css
+ * Tokens de diseño — CSS-REFERENCE (Kodice Landing)
+ */
+
+:root {
+    /* Tipografía */
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Colores de superficie (modo claro) */
+    --bg-primary: #f8f7ff;
+    --bg-secondary: #f0effe;
+    --surface: #ffffff;
+    --border: #ddd8f8;
+    --border-dark: #3b2f6e;
+
+    /* Colores de texto */
+    --text-primary: #13111f;
+    --text-secondary: #3d3660;
+    --text-muted: #7c6faa;
+    --text-on-dark: #e9e4ff;
+    --text-on-accent: #ffffff;
+
+    /* Acento principal: Violeta */
+    --violet: #7c3aed;
+    --violet-light: #a78bfa;
+    --violet-dark: #5b21b6;
+    --violet-soft: #ede9fe;
+
+    /* Contraste: Cyan */
+    --cyan: #06b6d4;
+    --cyan-light: #22d3ee;
+    --cyan-dark: #0891b2;
+    --cyan-soft: #e0f9ff;
+
+    /* Fondos oscuros */
+    --dark-base: #0f0c29;
+    --dark-mid: #302b63;
+    --dark-card: #1e1a35;
+    --dark-soft: #13111f;
+
+    /* Degradados */
+    --grad-hero: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    --grad-accent: linear-gradient(90deg, #7c3aed, #06b6d4);
+    --grad-accent-hover: linear-gradient(90deg, #5b21b6, #0891b2);
+    --grad-text: linear-gradient(90deg, #a78bfa, #22d3ee);
+    --grad-card: linear-gradient(135deg, #1e1a35, #2d2657);
+    --grad-subtle: linear-gradient(135deg, #f8f7ff, #ede9fe);
+
+    /* Colores de estado */
+    --success-color: #4caf50;
+    --success-bg: #e8f5e8;
+    --success-dark: #2e7d32;
+    --warning-color: #ff9800;
+    --warning-bg: #fff3e0;
+    --warning-dark: #e65100;
+    --danger-color: #f44336;
+    --danger-bg: #ffebee;
+    --danger-dark: #c62828;
+    --info-color: var(--cyan);
+    --info-bg: var(--cyan-soft);
+    --info-dark: var(--cyan-dark);
+
+    /* Espaciado */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 40px;
+    --spacing-2xl: 64px;
+
+    /* Tamaños de fuente */
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-base: 16px;
+    --font-size-md: 18px;
+    --font-size-lg: 22px;
+    --font-size-xl: 28px;
+    --font-size-2xl: 40px;
+
+    /* Radios */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-full: 9999px;
+
+    /* Sombras — tono violeta para coherencia */
+    --shadow-sm: 0 1px 3px rgba(124,58,237,0.08);
+    --shadow-md: 0 4px 16px rgba(124,58,237,0.15);
+    --shadow-lg: 0 8px 32px rgba(124,58,237,0.22);
+    --shadow-glow: 0 0 24px rgba(124,58,237,0.35);
+
+    /* Dimensiones de layout */
+    --navbar-height: 64px;
+    --container-max: 1200px;
+    --container-md: 800px;
+
+    /* Ancla para focus rings (usar variables, no literales) */
+    --focus-ring: rgba(124,58,237,0.12);
+    /* Fondo semitransparente para overlays y modales (oscuro a 80%) */
+    --overlay-dark: rgba(15,12,41,0.8);
+}

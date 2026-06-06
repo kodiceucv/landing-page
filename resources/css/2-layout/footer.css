@@ -1,0 +1,62 @@
+/**
+ * 2-layout/footer.css
+ * Footer principal
+ */
+
+.footer {
+    background: var(--grad-hero);
+    color: var(--text-on-dark);
+    padding-top: var(--spacing-2xl);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.footer-brand p {
+    color: var(--text-on-dark);
+    font-size: var(--font-size-sm);
+}
+
+.footer-links-title {
+    color: var(--text-on-dark);
+    font-size: var(--font-size-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.footer-link {
+    color: var(--border);
+    font-size: var(--font-size-sm);
+    transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+    color: var(--cyan-light);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border-dark);
+    padding: var(--spacing-lg) 0;
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+}

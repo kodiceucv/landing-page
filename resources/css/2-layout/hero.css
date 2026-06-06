@@ -1,0 +1,56 @@
+/**
+ * 2-layout/hero.css
+ * Sección hero / banner principal
+ */
+
+.hero {
+    min-height: 90vh;
+    /* Aplicamos el degradado del hero */
+    background: var(--grad-hero);
+    color: var(--text-on-dark);
+    display: flex;
+    align-items: center;
+    padding-top: var(--navbar-height);
+    position: relative;
+    /* Útil si luego quieres añadir un overlay o formas geométricas */
+}
+
+/* Aseguramos que el layout de la sección hero pueda tener texto a un lado e imagen al otro */
+.hero .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: var(--spacing-xl);
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-title {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--spacing-md);
+    line-height: 1.1;
+}
+
+.hero-subtitle {
+    font-size: var(--font-size-lg);
+    color: var(--text-on-dark);
+    margin-bottom: var(--spacing-lg);
+    font-weight: 400;
+}
+
+.hero-cta {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.hero-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}

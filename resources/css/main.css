@@ -1,0 +1,34 @@
+/**
+ * main.css
+ * Orquestador principal de estilos - Kodice Landing
+ */
+
+/* 1. Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+/* 2. Base */
+@import url('./1-base/variables.css');
+@import url('./1-base/reset.css');
+@import url('./1-base/typography.css');
+
+/* 3. Layout */
+@import url('./2-layout/main-layout.css');
+@import url('./2-layout/navbar.css');
+@import url('./2-layout/hero.css');
+@import url('./2-layout/footer.css');
+
+/* 4. Components */
+@import url('./3-components/buttons.css');
+@import url('./3-components/forms.css');
+@import url('./3-components/cards.css');
+@import url('./3-components/team-card.css');
+@import url('./3-components/alerts.css');
+@import url('./3-components/toast.css');
+@import url('./3-components/modal.css');
+@import url('./3-components/utilities.css');
+
+/* 5. Pages (Archivo preparado para estilos únicos) */
+@import url('./4-pages/pages.css');
+
+/* 6. Responsive (Siempre al final para sobreescribir) */
+@import url('./5-responsive/responsive.css');

@@ -1,0 +1,61 @@
+/**
+ * 2-layout/main-layout.css
+ * Estructura general (contenedor, secciones, grid base)
+ */
+
+/* Contenedores */
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+.container-md {
+    width: 100%;
+    max-width: var(--container-md);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+/* Secciones */
+.section {
+    padding: var(--spacing-2xl) 0;
+    background-color: var(--bg-primary);
+}
+
+.section-alt {
+    background-color: var(--bg-secondary);
+}
+
+.section-dark {
+    background: var(--grad-hero);
+    color: var(--text-on-dark);
+}
+
+/* Sobreescribir el color de texto y headings si estamos en una sección oscura */
+.section-dark h1,
+.section-dark h2,
+.section-dark h3,
+.section-dark h4,
+.section-dark h5,
+.section-dark h6 {
+    color: var(--text-on-dark);
+}
+
+.section-dark p {
+    color: var(--text-on-dark);
+}
+
+/* Grids Base (El colapso a 1 columna se manejará en 5-responsive/responsive.css) */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+}

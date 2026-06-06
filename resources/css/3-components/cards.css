@@ -1,0 +1,71 @@
+/**
+ * 3-components/cards.css
+ * Cards genéricas reutilizables
+ */
+
+.card {
+    background-color: var(--surface);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+/* Variante Oscura */
+.card-dark {
+    background: var(--grad-card);
+    color: var(--text-on-dark);
+    border: 1px solid var(--border-dark);
+    /* Enmarca el degradado */
+}
+
+.card-dark .card-title {
+    color: var(--text-on-dark);
+}
+
+.card-dark .card-text {
+    color: var(--border);
+}
+
+/* Estructura Interna */
+.card-header {
+    margin-bottom: var(--spacing-md);
+}
+
+.card-icon {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--spacing-sm);
+    color: var(--violet);
+}
+
+.card-title {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-xs);
+}
+
+.card-body {
+    flex-grow: 1;
+    /* Permite que el footer se empuje hacia abajo si las cards tienen misma altura */
+}
+
+.card-text {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.card-footer {
+    margin-top: var(--spacing-md);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--border);
+}
+
+.card-dark .card-footer {
+    border-top-color: var(--dark-mid);
+}
